@@ -1,4 +1,4 @@
-<svg width="1200" height="620" viewBox="0 0 1200 620" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Vincent Hoebler (Nitrovinzleo) — Software Engineer Fullstack">
+<svg width="1200" height="620" viewBox="0 0 1200 620" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Vincent Hoebler (Nitrovinzleo) — Fullstack Software Engineer">
   <defs>
     <linearGradient id="rubyCover" x1="734" y1="238" x2="1156" y2="420" gradientUnits="userSpaceOnUse">
       <stop offset="0%" stop-color="#7F1D1D"/>
@@ -85,10 +85,10 @@
 
   <!-- Right Editorial Sub-Deck -->
   <text x="734" y="142" fill="#3F4A44" font-family="'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, 'SF Pro Text', sans-serif" font-size="15.5" font-weight="500">
-    Fullstack chez France SCPI · Ex-M6 Groupe · EFREI Paris B3.
+    Fullstack at France SCPI · Ex-M6 Group · EFREI Paris B3.
   </text>
   <text x="734" y="166" fill="#3F4A44" font-family="'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, 'SF Pro Text', sans-serif" font-size="15.5" font-weight="500">
-    Laravel, React, FastAPI, AWS Lambda, RGAA &amp; outils IA.
+    Laravel, React, FastAPI, AWS Lambda, RGAA &amp; AI tools.
   </text>
 
   <!-- ===================================================================== -->
@@ -152,13 +152,13 @@
     </text>
 
     <text x="68" y="504" fill="#120B10" font-family="'Bricolage Grotesque', 'Plus Jakarta Sans', sans-serif" font-size="20.5" font-weight="800" letter-spacing="-0.4">
-      Virtual Piano — Frappe Magique &amp; Auto-Play MIDI
+      Virtual Piano — Magic Typing &amp; MIDI Auto-Play
     </text>
     <text x="68" y="532" fill="#3F4A44" font-family="'Plus Jakarta Sans', sans-serif" font-size="14" font-weight="500">
-      Application desktop Electron + Tone.js MIDI avec synthèse réaliste, routage VB-Cable,
+      Electron + Tone.js MIDI desktop app with realistic synthesis, VB-Cable routing,
     </text>
     <text x="68" y="554" fill="#3F4A44" font-family="'Plus Jakarta Sans', sans-serif" font-size="14" font-weight="500">
-      mode streaming temps réel et intégration Discord Rich Presence.
+      real-time streaming mode and Discord Rich Presence integration.
     </text>
   </g>
 
@@ -187,7 +187,7 @@
     <circle cx="862" cy="313" r="1.5" fill="#FFFFFF" fill-opacity="0.9"/>
     <path d="M1100 290H1120M1110 280V300M1103.0 283.0L1117.0 297.0M1103.0 297.0L1117.0 283.0" stroke="#FFFFFF" stroke-opacity="0.8" stroke-width="1.4" stroke-linecap="round"/>
     <text x="760" y="274" fill="#FACC15" font-family="'JetBrains Mono', ui-monospace, monospace" font-size="11" font-weight="700" letter-spacing="1.2">
-      JOYEUX NOËL  ·  EX-M6 GROUPE
+      MERRY CHRISTMAS  ·  EX-M6 GROUP
     </text>
     <text x="758" y="364" fill="#FBF7F8" fill-opacity="0.94" font-family="'Bricolage Grotesque', Georgia, serif" font-size="40" font-weight="800" letter-spacing="1.2">
       FULLSTACK
@@ -212,10 +212,10 @@
 
     <!-- Muted Rose-Pearl Body -->
     <text x="758" y="520" fill="#CFE3D6" font-family="'Plus Jakarta Sans', sans-serif" font-size="13.5" font-weight="400">
-      API REST &amp; RGAA chez M6 (Gulli, Tiji, Canal J).
+      REST APIs &amp; RGAA at M6 (Gulli, Tiji, Canal J).
     </text>
     <text x="758" y="542" fill="#CFE3D6" font-family="'Plus Jakarta Sans', sans-serif" font-size="13.5" font-weight="400">
-      Workflow AI-native : Claude Code, agents &amp; skills.
+      AI-native workflow: Claude Code, agents &amp; skills.
     </text>
     <!-- Holly -->
     <g transform="translate(1118, 548)">

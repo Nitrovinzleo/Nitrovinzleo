@@ -1,21 +1,21 @@
 <p align="center">
-  🎄 ❄️ <b>Joyeuses fêtes !</b> ❄️ 🎄
+  🎄 ❄️ <b>Happy Holidays!</b> ❄️ 🎄
 </p>
 
 <p align="center">
-  <img alt="Vincent Hoebler (Nitrovinzleo) — Software Engineer Fullstack" src="./assets/studio-profile.svg" width="100%" />
+  <img alt="Vincent Hoebler (Nitrovinzleo) — Fullstack Software Engineer" src="./assets/studio-profile.svg" width="100%" />
 </p>
 
 <br />
 
-### Expériences professionnelles
+### Professional Experience
 
-- **Développeur Fullstack (Alternance) — France SCPI** *(En cours)*
-  Développement web fullstack (**Laravel / Blade / PHP / JavaScript**), conception d'interfaces et évolution de la plateforme produit.
-- **Stage Développeur Backend — M6 Groupe** *(2026)*
-  Développement d'API REST en **Python (FastAPI)**, création de fonctions **AWS Lambda** (Python / JavaScript) pour la gestion des avatars de l'application **Gulli**, intégration Front/Back et services **AWS Cloud** (Lambda, DynamoDB).
-- **Stage Accessibilité Web — M6 Groupe** *(2025 — 2 mois)*
-  Mise en conformité **RGAA** des sites du groupe M6 (notamment **gulli.fr**) et rédaction des guidelines d'accessibilité pour les plateformes jeunesse (**tiji.fr**, **canalj.fr**).
+- **Fullstack Developer (Work-Study) — France SCPI** *(Current)*
+  Fullstack web development (**Laravel / Blade / PHP / JavaScript**), UI design and ongoing evolution of the product platform.
+- **Backend Developer Intern — M6 Group** *(2026)*
+  Built REST APIs in **Python (FastAPI)**, developed **AWS Lambda** functions (Python / JavaScript) for avatar management in the **Gulli** app, front/back-end integration and **AWS Cloud** services (Lambda, DynamoDB).
+- **Web Accessibility Intern — M6 Group** *(2025 — 2 months)*
+  Brought M6 Group websites (including **gulli.fr**) into compliance with **RGAA** (the French WCAG-based accessibility standard) and wrote accessibility guidelines for the kids' platforms (**tiji.fr**, **canalj.fr**).
 
 ---
 
@@ -23,11 +23,11 @@
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Nitrovinzleo/Nitrovinzleo/output/github-contribution-grid-snake-dark.svg" />
     <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Nitrovinzleo/Nitrovinzleo/output/github-contribution-grid-snake.svg" />
-    <img alt="Activité GitHub" src="https://raw.githubusercontent.com/Nitrovinzleo/Nitrovinzleo/output/github-contribution-grid-snake.svg" width="100%" />
+    <img alt="GitHub activity" src="https://raw.githubusercontent.com/Nitrovinzleo/Nitrovinzleo/output/github-contribution-grid-snake.svg" width="100%" />
   </picture>
 </p>
 
 <p align="center">
-  🎅 <i>Le serpent mange mes commits en attendant le Père Noël.</i> 🎁<br/>
-  Joyeux Noël et bonne année 2027 !
+  🎅 <i>The snake is eating my commits while waiting for Santa.</i> 🎁<br/>
+  Merry Christmas and Happy New Year 2027!
 </p>
