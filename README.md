@@ -1,4 +1,8 @@
 <p align="center">
+  🎄 ❄️ <b>Joyeuses fêtes !</b> ❄️ 🎄
+</p>
+
+<p align="center">
   <img alt="Vincent Hoebler (Nitrovinzleo) — Software Engineer Fullstack" src="./assets/studio-profile.svg" width="100%" />
 </p>
 
@@ -21,4 +25,9 @@
     <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Nitrovinzleo/Nitrovinzleo/output/github-contribution-grid-snake.svg" />
     <img alt="Activité GitHub" src="https://raw.githubusercontent.com/Nitrovinzleo/Nitrovinzleo/output/github-contribution-grid-snake.svg" width="100%" />
   </picture>
+</p>
+
+<p align="center">
+  🎅 <i>Le serpent mange mes commits en attendant le Père Noël.</i> 🎁<br/>
+  Joyeux Noël et bonne année 2027 !
 </p>
