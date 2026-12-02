@@ -28,6 +28,6 @@
 </p>
 
 <p align="center">
-  🎅 <i>The snake is eating my commits while waiting for Santa.</i> 🎁<br/>
+  🎅 <i>Santa travels in his sleigh to visit all the homes of well-behaved children.  </i> 🎁<br/>
   Merry Christmas and Happy New Year 2027!
 </p>
